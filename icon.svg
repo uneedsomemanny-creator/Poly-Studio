@@ -1,0 +1,54 @@
+# Poly Studio — Paper Trading on iPhone
+
+A mobile-optimized Polymarket paper trading + trader-discovery app. Deploy free, add to your iPhone home screen, use like a native app.
+
+## Deploy to iPhone in 10 minutes
+
+### Step 1 — Put the code on GitHub (5 min)
+
+1. Go to **github.com** → sign up or log in
+2. Click the **+** in the top-right → **New repository**
+3. Name it `poly-studio` → keep it Public (required for free Vercel) → click **Create repository**
+4. On the empty repo page, click **uploading an existing file**
+5. Drag **every file and folder from this project** into the upload area (including `src/`, `public/`, `package.json`, etc.)
+6. Scroll down, click **Commit changes**
+
+### Step 2 — Deploy with Vercel (3 min)
+
+1. Go to **vercel.com** → click **Sign Up** → choose **Continue with GitHub**
+2. Click **Add New → Project**
+3. Find your `poly-studio` repo in the list → click **Import**
+4. Leave all settings as default → click **Deploy**
+5. Wait ~60 seconds for the build. You'll get a URL like `poly-studio-xyz.vercel.app`
+
+### Step 3 — Add to iPhone home screen (30 sec)
+
+1. Open the Vercel URL in **Safari** on your iPhone (must be Safari, not Chrome)
+2. Tap the **Share** button (square with an up arrow)
+3. Scroll down, tap **Add to Home Screen**
+4. Name it → **Add**
+
+Icon appears on your home screen. Tapping it opens the app full-screen with no browser UI. All paper trading data persists on your phone via localStorage.
+
+## Making updates
+
+Any time you want to change the app:
+- Edit the files on GitHub directly (pencil icon) or re-upload
+- Vercel auto-rebuilds and pushes to your URL within a minute
+- Refresh the app on your phone to get the update
+
+## Running locally (optional)
+
+If you want to test changes before pushing to GitHub:
+```
+npm install
+npm run dev
+```
+Open the URL it prints (usually `http://localhost:5173`).
+
+## Notes
+
+- **Paper trading only** — no real money, no wallet connection, no orders placed on Polymarket
+- **Data is local** — your portfolio lives in your phone's browser storage. Clearing Safari data wipes it.
+- **Read-only API access** — Polymarket's public APIs (`gamma-api`, `data-api`) work from any location
+- **Prices update on refresh** — hit the refresh button on the Markets tab to re-fetch current odds
